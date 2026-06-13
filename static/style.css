@@ -1,0 +1,81 @@
+:root {
+  --bg: #0e1512;
+  --panel: #14201b;
+  --line: rgba(230, 240, 234, 0.1);
+  --fg: #eaf2ec;
+  --muted: #8fa69a;
+  --accent: #5fd39a;
+  --accent-warm: #e8a15f;
+}
+
+* { box-sizing: border-box; margin: 0; }
+
+html, body { height: 100%; }
+
+body {
+  display: flex;
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  color: var(--fg);
+  background: var(--bg);
+}
+
+#sidebar {
+  width: 320px;
+  flex-shrink: 0;
+  padding: 22px;
+  background: var(--panel);
+  border-right: 1px solid var(--line);
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  overflow-y: auto;
+}
+
+#sidebar h1 { font-size: 1.5rem; letter-spacing: -0.02em; }
+.tagline { margin-top: 8px; font-size: 0.85rem; line-height: 1.5; color: var(--muted); }
+abbr { text-decoration: underline dotted; cursor: help; }
+
+.field { display: flex; flex-direction: column; gap: 6px; font-size: 0.8rem; color: var(--muted); }
+.field span { text-transform: uppercase; letter-spacing: 0.08em; }
+select {
+  appearance: none;
+  background: var(--bg);
+  color: var(--fg);
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 10px 12px;
+  font-size: 0.95rem;
+  cursor: pointer;
+}
+select:focus { outline: 1px solid var(--accent); }
+
+.toggle { display: flex; align-items: center; gap: 10px; font-size: 0.9rem; cursor: pointer; }
+.toggle em { color: var(--muted); font-style: normal; font-size: 0.78rem; }
+.toggle input { accent-color: var(--accent); width: 16px; height: 16px; }
+
+.stats {
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 14px;
+  background: var(--bg);
+  font-size: 0.85rem;
+  line-height: 1.7;
+}
+.stats .big { font-size: 1.8rem; font-weight: 700; color: var(--accent); }
+
+footer { margin-top: auto; font-size: 0.78rem; color: var(--muted); }
+#status { color: var(--accent); }
+.credit { margin-top: 8px; }
+.credit a { color: var(--accent); }
+
+#map { flex: 1; height: 100%; background: #0a0f0d; }
+
+/* Leaflet popup theming */
+.leaflet-popup-content-wrapper, .leaflet-popup-tip {
+  background: var(--panel);
+  color: var(--fg);
+  border: 1px solid var(--line);
+}
+.leaflet-popup-content { font-size: 0.85rem; line-height: 1.5; }
+.leaflet-popup-content b { color: var(--accent); }
+.sighting-sp { font-style: italic; }

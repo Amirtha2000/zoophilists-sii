@@ -1,0 +1,10 @@
+# python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+instance/
+.ipynb_checkpoints/
+
+# os
+.DS_Store

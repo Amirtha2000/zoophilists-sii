@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Zoophilists — Wildlife Sightings Map</title>
+  <link rel="stylesheet"
+        href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+  <link rel="stylesheet" href="/static/style.css" />
+</head>
+<body>
+  <aside id="sidebar">
+    <header>
+      <h1>🐾 Zoophilists</h1>
+      <p class="tagline">A wildlife-sightings map for animal lovers, built on
+        open <abbr title="Spatial Information Infrastructure">SII</abbr> —
+        GBIF occurrence services &amp; OGC map tiles.</p>
+    </header>
+
+    <label class="field">
+      <span>Species</span>
+      <select id="species"></select>
+    </label>
+
+    <label class="field">
+      <span>Region</span>
+      <select id="country">
+        <option value="">🌍 Worldwide</option>
+        <option value="IN">India</option>
+        <option value="NP">Nepal</option>
+        <option value="LK">Sri Lanka</option>
+        <option value="BD">Bangladesh</option>
+      </select>
+    </label>
+
+    <label class="toggle">
+      <input type="checkbox" id="density" checked />
+      <span>GBIF density layer <em>(OGC tiles)</em></span>
+    </label>
+
+    <div id="stats" class="stats"></div>
+
+    <footer>
+      <span id="status">Loading…</span>
+      <p class="credit">Data: <a href="https://www.gbif.org" target="_blank"
+         rel="noopener">GBIF</a> · Basemap © OpenStreetMap</p>
+    </footer>
+  </aside>
+
+  <main id="map"></main>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="/static/app.js"></script>
+</body>
+</html>

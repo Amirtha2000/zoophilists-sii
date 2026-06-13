@@ -1,0 +1,18 @@
+{
+  "type": "FeatureCollection",
+  "note": "Offline fallback — representative Bengal Tiger sightings across Indian tiger reserves.",
+  "features": [
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[76.50,26.02]},"properties":{"species":"Panthera tigris tigris","date":"2022-03-14","locality":"Ranthambore NP","country":"IN","dataset":"iNaturalist","basisOfRecord":"HUMAN_OBSERVATION"}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[80.95,23.70]},"properties":{"species":"Panthera tigris tigris","date":"2021-11-02","locality":"Bandhavgarh NP","country":"IN","dataset":"iNaturalist","basisOfRecord":"HUMAN_OBSERVATION"}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[80.60,22.33]},"properties":{"species":"Panthera tigris tigris","date":"2023-01-19","locality":"Kanha NP","country":"IN","dataset":"GBIF network","basisOfRecord":"HUMAN_OBSERVATION"}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[78.94,29.53]},"properties":{"species":"Panthera tigris tigris","date":"2020-12-08","locality":"Jim Corbett NP","country":"IN","dataset":"iNaturalist","basisOfRecord":"HUMAN_OBSERVATION"}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[88.90,21.95]},"properties":{"species":"Panthera tigris tigris","date":"2022-07-21","locality":"Sundarbans","country":"IN","dataset":"GBIF network","basisOfRecord":"HUMAN_OBSERVATION"}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[79.38,20.21]},"properties":{"species":"Panthera tigris tigris","date":"2023-02-11","locality":"Tadoba-Andhari TR","country":"IN","dataset":"iNaturalist","basisOfRecord":"HUMAN_OBSERVATION"}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[76.13,12.02]},"properties":{"species":"Panthera tigris tigris","date":"2021-05-30","locality":"Nagarhole NP","country":"IN","dataset":"GBIF network","basisOfRecord":"HUMAN_OBSERVATION"}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[77.23,9.55]},"properties":{"species":"Panthera tigris tigris","date":"2020-09-17","locality":"Periyar TR","country":"IN","dataset":"iNaturalist","basisOfRecord":"HUMAN_OBSERVATION"}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[93.37,26.58]},"properties":{"species":"Panthera tigris tigris","date":"2022-10-05","locality":"Kaziranga NP","country":"IN","dataset":"GBIF network","basisOfRecord":"HUMAN_OBSERVATION"}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[76.42,27.31]},"properties":{"species":"Panthera tigris tigris","date":"2021-04-12","locality":"Sariska TR","country":"IN","dataset":"iNaturalist","basisOfRecord":"HUMAN_OBSERVATION"}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[79.30,21.72]},"properties":{"species":"Panthera tigris tigris","date":"2023-03-28","locality":"Pench TR","country":"IN","dataset":"GBIF network","basisOfRecord":"HUMAN_OBSERVATION"}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[76.63,11.67]},"properties":{"species":"Panthera tigris tigris","date":"2022-01-09","locality":"Bandipur NP","country":"IN","dataset":"iNaturalist","basisOfRecord":"HUMAN_OBSERVATION"}}
+  ]
+}
